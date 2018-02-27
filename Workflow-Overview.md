@@ -1,6 +1,6 @@
 ## How each task works
-Creating new
-Editing
-Review
-Curation
-...
+- Creating new
+- Editing
+- Review
+- Curation
+- ...
