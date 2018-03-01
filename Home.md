@@ -1,1 +1,1 @@
-Welcome to the junk4 wiki!
+Welcome to the junk4 wiki! Everything here is a work in progress and is very likely to change.
